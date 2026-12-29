@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GYM TRACKER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>GYM TRACKER</h1>
+    <p>MY PERSONAL WORKOUT</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>今日も鍛えよう。</h2>
+      <p id="today"></p>
+    </section>
+
+    <section class="menu">
+      <h2>TRAINING MENU</h2>
+      <div class="menu-grid">
+  <button onclick="showMenu('胸')">胸</button>
+  <button onclick="showMenu('三頭筋')">三頭筋</button>
+  <button onclick="showMenu('背中')">背中</button>
+  <button onclick="showMenu('二頭筋')">二頭筋</button>
+  <button onclick="showMenu('肩')">肩</button>
+  <button onclick="showMenu('腹筋')">腹筋</button>
+</div>
+
+<div id="menu-display"></div>
+    </section>
+
+    <section class="records">
+  <h2>WORKOUT RECORD</h2>
+
+  <div class="record-form">
+    <label>トレーニング種目</label>
+    <input type="text" id="exercise" placeholder="例：ベンチプレス">
+
+    <label>重量（kg）</label>
+    <input type="number" id="weight" placeholder="例：60">
+
+    <label>回数</label>
+    <input type="number" id="reps" placeholder="例：10">
+
+    <label>セット数</label>
+    <input type="number" id="sets" placeholder="例：3">
+
+    <button onclick="addRecord()">記録する</button>
+  </div>
+
+  <h3>トレーニング履歴</h3>
+  <div id="record-list"></div>
+</section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0c100d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #141a15;
+  padding: 25px 40px;
+  border-bottom: 2px solid #9be564;
+}
+
+header h1 {
+  color: #9be564;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #888;
+  font-size: 11px;
+  margin-top: 5px;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #1c2b1c, #141a15);
+  padding: 45px;
+  border-radius: 15px;
+  border: 1px solid #354a32;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+#today {
+  color: #9be564;
+}
+
+.menu, .records {
+  background: #141a15;
+  padding: 30px;
+  margin-top: 25px;
+  border-radius: 12px;
+  border: 1px solid #293329;
+}
+
+.menu h2, .records h2 {
+  color: #9be564;
+  margin-bottom: 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.menu-grid button {
+  background: #202b20;
+  border: 1px solid #40553b;
+  color: white;
+  padding: 25px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-grid button:hover {
+  background: #9be564;
+  color: #101510;
+  transform: translateY(-3px);
+}
+
+.records p {
+  color: #aaa;
+}
+
+@media (max-width: 600px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+}
+/* トレーニング記録フォーム */
+.record-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.record-form label {
+  color: #9be564;
+  margin-top: 10px;
+}
+
+.record-form input {
+  background: #202b20;
+  border: 1px solid #40553b;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.record-form input:focus {
+  outline: 2px solid #9be564;
+}
+
+.record-form button {
+  background: #9be564;
+  color: #101510;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.record-form button:hover {
+  background: #b5ff7d;
+}
+
+.records h3 {
+  color: #9be564;
+  margin-bottom: 15px;
+}
+
+#record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
